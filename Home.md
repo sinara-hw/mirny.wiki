@@ -2,7 +2,7 @@
 
 Mirny is a low-cost PLL/VCO-based microwave frequency synthesiser, designed for non-critical applications such as driving AOMs/EOMs.
 
-Like the [Urukul DDS Synthesiser](Urukul) but with a VCO/PLL as the synthesizer and options for frequency double/tripler.
+Like the [Urukul DDS Synthesiser](https://github.com/sinara-hw/Urukul/wiki) but with a VCO/PLL as the synthesizer and options for frequency double/tripler.
 
 
 There are a couple of things that make Mirny different from Urukul:
