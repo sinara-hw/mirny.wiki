@@ -20,7 +20,7 @@ Status: idea. not funded.
 
 * Four channels per board if possible, two otherwise.
 * No requirement for deterministic phase control or sub kHz resolution.
-* To be used with [external power amp](RFPA) if required/desired.
+* To be used with [external power amp](https://github.com/sinara-hw/Booster/wiki) if required/desired.
 * SPI plus a couple TTL/CS for attenuators/RF switches. If needed with a SPI
   based decoder, e.g.
   [PCA9502 8-bit I/O
