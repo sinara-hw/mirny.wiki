@@ -26,3 +26,7 @@ Status: hardware prototypes exist, to be funded
 * CPLD for SPI routing and configuration/status queries
 
 ![Mirny](Mirny_v1.0_top_small.jpg)
+
+# CPLD dateware and ARTIQ driver
+
+* [Mirny CPLD gateware features](https://github.com/quartiq/mirny/issues/1)
