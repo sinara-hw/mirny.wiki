@@ -27,6 +27,6 @@ Status: hardware prototypes exist, to be funded
 
 ![Mirny](Mirny_v1.0_top_small.jpg)
 
-# CPLD dateware and ARTIQ driver
+# CPLD gateware and ARTIQ driver
 
 * [Mirny CPLD gateware features](https://github.com/quartiq/mirny/issues/1)
