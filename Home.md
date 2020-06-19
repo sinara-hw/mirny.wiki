@@ -1,6 +1,10 @@
-# Mirny microwave synthesiser extension
+# Mirny
 
 Mirny is a low-cost wide-band PLL/VCO-based microwave frequency synthesiser.
+
+Design files (schematics, PCB layouts, BOMs) can be found at [Mirny/releases](https://github.com/sinara-hw/Mirny/releases).
+
+## Overview
 
 Like the [Urukul DDS Synthesiser](https://github.com/sinara-hw/Urukul/wiki) but with a VCO/PLL (ADF4355, ADF4356, ADF5355, or ADF5356) as the synthesizer and options for frequency double/tripler and analog frontend mezzanines.
 
