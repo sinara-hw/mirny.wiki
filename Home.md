@@ -36,8 +36,6 @@ Status: hardware prototypes exist, to be funded
 * [Almazny](https://github.com/sinara-hw/Almazny/wiki) - for frequencies up to 12 GHz
 * Potential frequency converting mezzanine for frequencies >12 GHz
 
-Allows
-
 # CPLD gateware and ARTIQ driver
 
 * [Mirny CPLD gateware features](https://github.com/quartiq/mirny/issues/1)
