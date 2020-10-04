@@ -22,7 +22,7 @@ Status: hardware prototypes exist, to be funded
 
 ## Specification
 
-* 50 MHz to 4 GHz (maybe 6.8 GHz) on board, 13.6 GHz with mezzanines, more if the mezzanines perform frequency conversion.
+* 50 MHz to 4 GHz (maybe 6.8 GHz) on board, 12 GHz with Almazny mezzanine.
 * Digital attenuators
 * RF switches
 * preamplifiers
@@ -30,6 +30,13 @@ Status: hardware prototypes exist, to be funded
 * CPLD for SPI routing and configuration/status queries
 
 ![Mirny](Mirny_v1.0_top_small.jpg)
+
+# Mezzanines
+
+* [Almazny](https://github.com/sinara-hw/Almazny/wiki) - for frequencies up to 12 GHz
+* Potential frequency converting mezzanine for frequencies >12 GHz
+
+Allows
 
 # CPLD gateware and ARTIQ driver
 
