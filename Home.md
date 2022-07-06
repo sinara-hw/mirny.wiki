@@ -18,7 +18,7 @@ Comparing Mirny to Urukul:
 * Large frequency changes are not "agile" (take a few ms) and do not have high timing resolution, small frequency changes (<10 kHz) can be made rapidly
 * RF switch changes or attenuator changes still benefit from high timing resolution through the EEM connector.
 
-Status: hardware prototypes exist, to be funded
+Status: in production
 
 ## Specification
 
